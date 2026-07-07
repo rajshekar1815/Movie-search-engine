@@ -1,3 +1,4 @@
+Intern ID: CITS6474
 # CineFind — Movie Search Engine
 
 A movie search website with a **local backend server** and SQLite database. Search and browse movies stored on your server — no frontend API key required.
